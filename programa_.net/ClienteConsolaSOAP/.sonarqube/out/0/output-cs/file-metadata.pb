@@ -1,0 +1,10 @@
+à
+ÔD:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.csutf-8¼
+²D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Properties\AssemblyInfo.csutf-8¬
+¢D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Program.csutf-8É
+¿D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.vista\LoginVista.csutf-8Í
+ÃD:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.utils\SessionManager.csutf-8Ç
+½D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.modelo\Usuario.csutf-8Õ
+ËD:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.controlador\LoginControlador.csutf-8Ú
+ÐD:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.controlador\ConversionControlador.csutf-8Ö
+ÊD:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\Reference.csutf-8

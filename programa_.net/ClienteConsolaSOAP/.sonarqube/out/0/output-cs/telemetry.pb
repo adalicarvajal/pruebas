@@ -1,0 +1,1 @@
+ÀR±D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\ClienteConsolaSOAP.csprojò	CSharp7_3

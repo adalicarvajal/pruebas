@@ -1,0 +1,6 @@
+projectKey=proyecto1
+serverUrl=http://localhost:9001
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9001/dashboard?id=proyecto1
+ceTaskId=b94eb319-e317-4a4e-b74c-5efa34ae2687
+ceTaskUrl=http://localhost:9001/api/ce/task?id=b94eb319-e317-4a4e-b74c-5efa34ae2687

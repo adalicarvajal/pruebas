@@ -1,0 +1,14 @@
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\bin\Debug\ClienteConsolaSOAP.exe.config
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\bin\Debug\ClienteConsolaSOAP.exe
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\bin\Debug\ClienteConsolaSOAP.pdb
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.csproj.AssemblyReference.cache
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.csproj.CoreCompileInputs.cache
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.exe
+C:\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.pdb
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\bin\Debug\ClienteConsolaSOAP.exe.config
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\bin\Debug\ClienteConsolaSOAP.exe
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\bin\Debug\ClienteConsolaSOAP.pdb
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.csproj.AssemblyReference.cache
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.csproj.CoreCompileInputs.cache
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.exe
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\obj\Debug\ClienteConsolaSOAP.pdb

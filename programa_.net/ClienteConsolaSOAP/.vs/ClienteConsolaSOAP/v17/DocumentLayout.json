@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\clienteconsolasoap\\espe.edu.ec.monster.controlador\\logincontrolador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|solutionrelative:clienteconsolasoap\\espe.edu.ec.monster.controlador\\logincontrolador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\clienteconsolasoap\\espe.edu.ec.monster.controlador\\conversioncontrolador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|solutionrelative:clienteconsolasoap\\espe.edu.ec.monster.controlador\\conversioncontrolador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\clienteconsolasoap\\espe.edu.ec.monster.modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|solutionrelative:clienteconsolasoap\\espe.edu.ec.monster.modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\clienteconsolasoap\\espe.edu.ec.monster.vista\\loginvista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|solutionrelative:clienteconsolasoap\\espe.edu.ec.monster.vista\\loginvista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\clienteconsolasoap\\espe.edu.ec.monster.utils\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|solutionrelative:clienteconsolasoap\\espe.edu.ec.monster.utils\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\clienteconsolasoap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038455E3-04B2-4439-B8A4-37B5ABCF63AA}|ClienteConsolaSOAP\\ClienteConsolaSOAP.csproj|solutionrelative:clienteconsolasoap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginControlador.cs",
+              "DocumentMoniker": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\LoginControlador.cs",
+              "RelativeDocumentMoniker": "ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\LoginControlador.cs",
+              "ToolTip": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\LoginControlador.cs",
+              "RelativeToolTip": "ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\LoginControlador.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:31:29.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConversionControlador.cs",
+              "DocumentMoniker": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\ConversionControlador.cs",
+              "RelativeDocumentMoniker": "ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\ConversionControlador.cs",
+              "ToolTip": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\ConversionControlador.cs",
+              "RelativeToolTip": "ClienteConsolaSOAP\\espe.edu.ec.monster.controlador\\ConversionControlador.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:38:53.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\Program.cs",
+              "RelativeDocumentMoniker": "ClienteConsolaSOAP\\Program.cs",
+              "ToolTip": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\Program.cs",
+              "RelativeToolTip": "ClienteConsolaSOAP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:27:14.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.utils\\SessionManager.cs",
+              "RelativeDocumentMoniker": "ClienteConsolaSOAP\\espe.edu.ec.monster.utils\\SessionManager.cs",
+              "ToolTip": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.utils\\SessionManager.cs",
+              "RelativeToolTip": "ClienteConsolaSOAP\\espe.edu.ec.monster.utils\\SessionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:32:45.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginVista.cs",
+              "DocumentMoniker": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.vista\\LoginVista.cs",
+              "RelativeDocumentMoniker": "ClienteConsolaSOAP\\espe.edu.ec.monster.vista\\LoginVista.cs",
+              "ToolTip": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.vista\\LoginVista.cs",
+              "RelativeToolTip": "ClienteConsolaSOAP\\espe.edu.ec.monster.vista\\LoginVista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:31:08.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.modelo\\Usuario.cs",
+              "RelativeDocumentMoniker": "ClienteConsolaSOAP\\espe.edu.ec.monster.modelo\\Usuario.cs",
+              "ToolTip": "C:\\00. SOA_SIN_BDD\\02. SOAP_DOTNET_CONUNI_GR04\\02. CLICON\\ClienteConsolaSOAP\\ClienteConsolaSOAP\\espe.edu.ec.monster.modelo\\Usuario.cs",
+              "RelativeToolTip": "ClienteConsolaSOAP\\espe.edu.ec.monster.modelo\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:29:49.731Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

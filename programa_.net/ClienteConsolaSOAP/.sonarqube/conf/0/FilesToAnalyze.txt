@@ -1,0 +1,15 @@
+﻿D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.controlador\ConversionControlador.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.controlador\LoginControlador.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.modelo\Usuario.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.utils\SessionManager.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\espe.edu.ec.monster.vista\LoginVista.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Program.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Properties\AssemblyInfo.cs
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\App.config
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\ConversionService.wsdl
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\espe.xsd
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\espe1.xsd
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\espe.disco
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\configuration91.svcinfo
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\configuration.svcinfo
+D:\Octavo Semestre\ARQUITECTURA DE SOFTWARE\Primer parcial\00. SOA_SIN_BDD\02. SOAP_DOTNET_CONUNI_GR04\02. CLICON\ClienteConsolaSOAP\ClienteConsolaSOAP\Connected Services\ServicioConversion\Reference.svcmap
